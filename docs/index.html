@@ -601,6 +601,17 @@
         .split-card .hero-cta-row { margin-top: 18px; }
         @media (max-width: 767px) { .split-card { margin-top: 20px; } }
         body { font-family: 'Inter', 'Gotham Book', sans-serif; }
+        .tst-carousel { position: relative; max-width: 980px; margin: 0 auto; }
+        .tst-track { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -ms-overflow-style: none; padding: 4px 0; }
+        .tst-track::-webkit-scrollbar { display: none; }
+        .tst-slide { flex: 0 0 85%; scroll-snap-align: center; background: #fff; border: 1px solid #e5e5e5; border-radius: 6px; box-shadow: 5px 5px 0 rgba(44, 62, 80, .10); padding: 22px 20px; margin: 0; box-sizing: border-box; display: flex; flex-direction: column; }
+        @media (min-width: 768px) { .tst-slide { flex: 0 0 calc((100% - 36px) / 3); } }
+        .tst-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 38px; height: 38px; border-radius: 50%; border: 1px solid #E8E0D7; background: #fff; color: #1A7A6E; font-size: 22px; line-height: 1; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,.12); z-index: 2; }
+        .tst-prev { left: -12px; } .tst-next { right: -12px; }
+        @media (max-width: 767px) { .tst-prev { left: 2px; } .tst-next { right: 2px; } }
+        .tst-dots { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
+        .tst-dot { width: 10px; height: 10px; border-radius: 50%; border: none; background: #cfd8d6; cursor: pointer; padding: 0; }
+        .tst-dot[aria-selected="true"] { background: #1A7A6E; }
     </style>
 </head>
 <body>
@@ -799,22 +810,21 @@
     <section class="testimonials">
         <div class="container">
             <h2 class="tst-h2">What Our Patients Say</h2>
-            <div class="tst-grid">
-                <blockquote class="tst-card">
-                    <p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-                    <p class="tst-quote">&ldquo;Dr. Javid and Dr. Nadi are amazing &mdash; helping to create the smile of my dreams. They always make me feel comfortable and the team is caring and kind!&rdquo;</p>
-                    <cite class="tst-cite">&mdash; Ellie</cite>
-                </blockquote>
-                <blockquote class="tst-card">
-                    <p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-                    <p class="tst-quote">&ldquo;After years of avoiding the dentist, the Dr. Smile team made me feel welcome. The procedure was painless and the result is incredible.&rdquo;</p>
-                    <cite class="tst-cite">&mdash; Carlos</cite>
-                </blockquote>
-                <blockquote class="tst-card">
-                    <p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-                    <p class="tst-quote">&ldquo;Dr. Javid and Dr. Nadi are absolutely incredible! They&rsquo;ve transformed my smile in ways I never imagined. Their attention to detail and genuine care for their patients is remarkable!&rdquo;</p>
-                    <cite class="tst-cite">&mdash; Maria</cite>
-                </blockquote>
+            <div class="tst-carousel" role="region" aria-roledescription="carousel" aria-label="Patient reviews">
+                <div class="tst-track" id="tst-track">
+                    <blockquote class="tst-slide" data-office="Newport Beach"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;Dr. Javid and Dr. Nadi are amazing &mdash; helping to create the smile of my dreams. They always make me feel comfortable and the team is caring and kind!&rdquo;</p><cite class="tst-cite">&mdash; Ellie &middot; Google review</cite></blockquote>
+                    <blockquote class="tst-slide" data-office="San Pedro"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;I really enjoy visiting Dr. Smile and their office team. They make me feel comfortable and make me feel like I'm part of their family. The best dentist in San Pedro.&rdquo;</p><cite class="tst-cite">&mdash; Google review &middot; San Pedro</cite></blockquote>
+                    <blockquote class="tst-slide" data-office="El Segundo"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;I am writing to express my gratitude for the exceptional care I received during my recent visit to Toothopia.&rdquo;</p><cite class="tst-cite">&mdash; Google review &middot; El Segundo</cite></blockquote>
+                    <blockquote class="tst-slide" data-office="Corona Del Mar"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;Had some important work getting done that I had avoided for awhile due to the potential of the pain but it was the complete opposite. The staff are easy to work with, detailed, and the procedure was much faster then expected. Expertise shows!&rdquo;</p><cite class="tst-cite">&mdash; Google review &middot; Corona Del Mar</cite></blockquote>
+                    <blockquote class="tst-slide" data-office="Torrance"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;I had the BEST dental experience I've ever had! Everyone was so friendly, Patty made me feel right at home!&rdquo;</p><cite class="tst-cite">&mdash; Google review &middot; Torrance</cite></blockquote>
+                    <blockquote class="tst-slide" data-office="Lomita"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;Amazing service! The staff is so kind and accommodating! Genuinely the best experience I've ever had at the dentist! My teeth look and feel wonderful!&rdquo;</p><cite class="tst-cite">&mdash; Google review &middot; Lomita</cite></blockquote>
+                    <blockquote class="tst-slide" data-office="Lomita"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;I love Dr Smile! Best dental office in the south bay! I hate coming to the dentist but I love coming because they always take care of me!&rdquo;</p><cite class="tst-cite">&mdash; Google review &middot; Lomita</cite></blockquote>
+                    <blockquote class="tst-slide" data-office="San Pedro"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;Great staff, very gentle with my 90 year old father. Highly recommend!&rdquo;</p><cite class="tst-cite">&mdash; Google review &middot; San Pedro</cite></blockquote>
+                    <blockquote class="tst-slide" data-office="Torrance"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;Me and my whole family have gone to Dr Smile for over 15 years. Dr. K is the most talented and honest dentist we have ever seen.&rdquo;</p><cite class="tst-cite">&mdash; Google review &middot; Torrance</cite></blockquote>
+                </div>
+                <button class="tst-nav tst-prev" aria-label="Previous reviews">&lsaquo;</button>
+                <button class="tst-nav tst-next" aria-label="Next reviews">&rsaquo;</button>
+                <div class="tst-dots" role="tablist" aria-label="Choose review"></div>
             </div>
             <p class="text-center" style="margin: 26px 0 0;"><a class="hero-cta" href="#locations" onclick="trackLocationClick('all','testimonial_cta','#locations')">Find your office</a></p>
         </div>
@@ -841,6 +851,49 @@
     <a href="#locations" onclick="trackLocationClick('all','sticky_cta','#locations')">Find your office</a>
 </div>
 <script>
+    (function () {
+        var track = document.getElementById('tst-track');
+        if (!track) return;
+        var slides = track.children, total = slides.length, dotsBox = document.querySelector('.tst-dots');
+        var viewed = {}, auto = null, idx = 0;
+        for (var i = 0; i < total; i++) {
+            var d = document.createElement('button');
+            d.className = 'tst-dot'; d.setAttribute('role', 'tab');
+            d.setAttribute('aria-label', 'Review ' + (i + 1)); d.dataset.i = i;
+            dotsBox.appendChild(d);
+        }
+        function cur() {
+            var w = track.scrollWidth - track.clientWidth;
+            if (w <= 0) return 0;
+            var per = (total > 1) ? w / (total - 1) : 1;
+            return Math.round(track.scrollLeft / per);
+        }
+        function mark() {
+            var i = cur();
+            var dots = dotsBox.children;
+            for (var j = 0; j < dots.length; j++) dots[j].setAttribute('aria-selected', j === i ? 'true' : 'false');
+            if (!viewed[i] && typeof gtag === 'function') {
+                viewed[i] = true;
+                gtag('event', 'testimonial_view', { office: slides[i].getAttribute('data-office') || '', position: (i + 1) + ' of ' + total, transport_type: 'beacon' });
+            }
+        }
+        function go(i) { slides[i].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' }); }
+        function startAuto() {
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            auto = setInterval(function () { idx = (cur() + 1) % total; go(idx); }, 6000);
+        }
+        function stopAuto() { if (auto) { clearInterval(auto); auto = null; } }
+        track.addEventListener('scroll', mark, { passive: true });
+        dotsBox.addEventListener('click', function (e) { var t = e.target; if (t.dataset.i !== undefined) { stopAuto(); idx = +t.dataset.i; go(idx); } });
+        document.querySelector('.tst-prev').addEventListener('click', function () { stopAuto(); idx = (cur() - 1 + total) % total; go(idx); });
+        document.querySelector('.tst-next').addEventListener('click', function () { stopAuto(); idx = (cur() + 1) % total; go(idx); });
+        var car = document.querySelector('.tst-carousel');
+        car.addEventListener('mouseenter', stopAuto); car.addEventListener('focusin', stopAuto);
+        car.addEventListener('mouseleave', startAuto); car.addEventListener('focusout', startAuto);
+        mark(); startAuto();
+    })();
+    </script>
+    <script>
     function trackLocationClick(city, linkType, url) {
         if (typeof gtag === 'function') {
             gtag('event', 'location_click', {
