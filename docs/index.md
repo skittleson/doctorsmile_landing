@@ -11,6 +11,7 @@
 
 **Hours:** Mon–Fri 8:00am–6:00pm, Sat/Sun by appointment — except Torrance:
 Mon–Wed 8:00am–6:00pm, Thu 9:00am–6:00pm, Fri 8:30am–5:00pm, Sat/Sun closed.
+**Benefits:** Five offices · Most PPO insurance accepted · Español spoken · Same-week appointments.
 
 ### El Segundo, CA
 General & family dentistry, oral surgery
@@ -24,6 +25,7 @@ Gum care, veneers & full-mouth restoration
 2104 Pacific Coast Hwy., Lomita, CA 90717
 - New Patients: [310-878-9532](tel:+1-310-878-9532)
 - Current Patients: [310-539-1111](tel:+1-310-539-1111)
+- Rating: 5.0 · 43 Doctor.com reviews
 - [More Info](https://doctorsmileonline.com/dentist-lomita/)
 
 ### San Pedro, CA
@@ -45,6 +47,14 @@ Cosmetic dentistry, veneers & All-on-Four implants
 2121 East Coast Hwy STE 140, Corona Del Mar, CA 92625
 - Call Now: [(949) 640-0222](tel:+1-949-640-0222)
 - [More Info](https://doctorsmileonline.com/dentist-newport/)
+
+## What Our Patients Say
+
+> ★★★★★ "Dr. Javid and Dr. Nadi are amazing — helping to create the smile of my dreams. They always make me feel comfortable and the team is caring and kind!" — Ellie
+
+> ★★★★★ "After years of avoiding the dentist, the Dr. Smile team made me feel welcome. The procedure was painless and the result is incredible." — Carlos
+
+> ★★★★★ "Dr. Javid and Dr. Nadi are absolutely incredible! They've transformed my smile in ways I never imagined. Their attention to detail and genuine care for their patients is remarkable!" — Maria
 
 ## New Patients Welcome
 
