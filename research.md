@@ -38,7 +38,7 @@ Other related sibling sites discovered (same "Dr. Smile" brand/network):
 | Lomita, CA | 2104 Pacific Coast Hwy., Lomita, CA 90717 | 310-878-9532 | 310-539-1111 |
 | San Pedro, CA | 1622 S Gaffey St., San Pedro, CA 90731 | 310-961-4222 | 310-548-8128 |
 | Torrance, CA | 24667 Crenshaw Blvd. #D, Torrance, CA 90505 | 310-341-4783 | 310-325-8555 |
-| Whittier, CA | 16135 Whittier Blvd. #105, Whittier, CA 90603 | 424-286-2947 | 562-943-1098 |
+| Newport Beach / Corona Del Mar, CA | 2121 East Coast Hwy Ste 140, Corona Del Mar, CA 92625 | 949-640-0222 | 949-640-0222 |
 
 **Footer:** "Dental Consulting By Progressive Dental" → links to `progressivedentalmarketing.com/consulting/` (site marketing/SEO is done by Progressive Dental Marketing).
 
@@ -79,7 +79,7 @@ Other service categories on Services page: **Prevention, Cosmetic Care, Restorat
 ### 3.4 Location / contact
 - Form "Preferred Location" options: **San Pedro, Torrance, Newport Beach, Lomita**.
 - Hours: Mon–Fri 8:00am–6:00pm; Sat/Sun by appointment only.
-- Schema.org structured data references: **2121 East Coast Hwy Ste 140, Corona Del Mar** and phone **949-640-0222** (Newport/Orange County outpost) — an inconsistency vs. the "South Bay/LA" offices and vs. the five locations on doctorsmile.com.
+- Schema.org structured data references: **2121 East Coast Hwy Ste 140, Corona Del Mar** and phone **949-640-0222** (Newport Beach / Orange County office) — matches the doctorsmile.com location list.
 - Social: facebook.com/drsmiledentalgroup, instagram.com/dr.smile_dental_group. WhatsApp link uses placeholder number `1234567890`.
 - Main CTA phone: **(310) 388-3669**.
 
@@ -113,16 +113,12 @@ A page titled **"Buy Tramadol Online – Fast & Secure Pain Management Solutions
 
 ## 5. Medical practice locations (consolidated)
 
-**South Bay / LA-area offices (from doctorsmile.com):**
+**Offices (from doctorsmile.com — Whittier replaced by Newport in Aug 2026 commit):**
 - El Segundo (11976 Aviation Blvd., 90304)
 - Lomita (2104 Pacific Coast Hwy., 90717)
 - San Pedro (1622 S Gaffey St., 90731)
 - Torrance (24667 Crenshaw Blvd. #D, 90505)
-- Whittier (16135 Whittier Blvd. #105, 90603)
-
-**Newport/Orange County outpost (from doctorsmileonline.com schema):**
-- "Corona Del Mar" — 2121 East Coast Hwy Ste 140
-- Phone 949-640-0222
+- Newport Beach / Corona Del Mar (2121 East Coast Hwy Ste 140, 92625) — phone 949-640-0222
 
 ---
 
