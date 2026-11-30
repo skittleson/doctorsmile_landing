@@ -597,7 +597,7 @@
         }
         .split-pic img { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 7px 7px 0 rgba(44, 62, 80, .12); }
         .split-card { background: #fff; border: 1px solid #E8E0D7; border-radius: 12px; box-shadow: 7px 7px 0 rgba(44, 62, 80, .12); padding: 26px 24px; margin-top: 20px; text-align: left; }
-        .hero-eyebrow { color: #E9A03B; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 600; font-family: 'Inter', 'Playfair Display', sans-serif; margin: 0 0 10px; }
+        .hero-eyebrow { color: #8A6A12; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 600; font-family: 'Inter', 'Playfair Display', sans-serif; margin: 0 0 10px; }
         .split-card .hero-cta-row { margin-top: 18px; }
         @media (max-width: 767px) { .split-card { margin-top: 20px; } }
         body { font-family: 'Inter', 'Gotham Book', sans-serif; }
@@ -612,9 +612,15 @@
         .tst-dots { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
         .tst-dot { width: 10px; height: 10px; border-radius: 50%; border: none; background: #cfd8d6; cursor: pointer; padding: 0; }
         .tst-dot[aria-selected="true"] { background: #1A7A6E; }
+        .skip-link { position: absolute; left: -9999px; top: 0; z-index: 100; background: #1A7A6E; color: #fff; padding: 10px 18px; border-radius: 0 0 6px 0; text-decoration: none; font-size: 14px; }
+        .skip-link:focus { left: 0; }
+        a:focus-visible, button:focus-visible { outline: 3px solid #1A7A6E; outline-offset: 2px; }
+        .tst-track:focus-visible { outline: 3px solid #1A7A6E; outline-offset: 2px; border-radius: 6px; }
+        .tst-pause { position: absolute; top: -40px; right: 0; background: none; border: 1px solid #E8E0D7; border-radius: 6px; color: #1A7A6E; font-size: 12px; padding: 4px 10px; cursor: pointer; }
     </style>
 </head>
 <body>
+<a class="skip-link" href="#locations">Skip to office locations</a>
 <header>
     <div class="container">
         <img src="img/logo.png" alt="Dr Smile Logo" class="headLogo" width="400" height="173" />
@@ -811,7 +817,7 @@
         <div class="container">
             <h2 class="tst-h2">What Our Patients Say</h2>
             <div class="tst-carousel" role="region" aria-roledescription="carousel" aria-label="Patient reviews">
-                <div class="tst-track" id="tst-track">
+                <div class="tst-track" id="tst-track" tabindex="0" role="group" aria-roledescription="slides" aria-label="Patient reviews, scroll with arrow keys">
                     <blockquote class="tst-slide" data-office="Newport Beach"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;Dr. Javid and Dr. Nadi are amazing &mdash; helping to create the smile of my dreams. They always make me feel comfortable and the team is caring and kind!&rdquo;</p><cite class="tst-cite">&mdash; Ellie &middot; Google review</cite></blockquote>
                     <blockquote class="tst-slide" data-office="San Pedro"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;I really enjoy visiting Dr. Smile and their office team. They make me feel comfortable and make me feel like I'm part of their family. The best dentist in San Pedro.&rdquo;</p><cite class="tst-cite">&mdash; Google review &middot; San Pedro</cite></blockquote>
                     <blockquote class="tst-slide" data-office="El Segundo"><p class="tst-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="tst-quote">&ldquo;I am writing to express my gratitude for the exceptional care I received during my recent visit to Toothopia.&rdquo;</p><cite class="tst-cite">&mdash; Google review &middot; El Segundo</cite></blockquote>
@@ -824,7 +830,8 @@
                 </div>
                 <button class="tst-nav tst-prev" aria-label="Previous reviews">&lsaquo;</button>
                 <button class="tst-nav tst-next" aria-label="Next reviews">&rsaquo;</button>
-                <div class="tst-dots" role="tablist" aria-label="Choose review"></div>
+                <button class="tst-pause" aria-pressed="false" aria-label="Pause automatic review rotation">Pause</button>
+                <div class="tst-dots" role="group" aria-label="Choose review"></div>
             </div>
             <p class="text-center" style="margin: 26px 0 0;"><a class="hero-cta" href="#locations" onclick="trackLocationClick('all','testimonial_cta','#locations')">Find your office</a></p>
         </div>
@@ -850,28 +857,35 @@
 <div class="sticky-call" role="navigation" aria-label="Call your nearest office">
     <a href="#locations" onclick="trackLocationClick('all','sticky_cta','#locations')">Find your office</a>
 </div>
-<script>
+    <script>
     (function () {
         var track = document.getElementById('tst-track');
         if (!track) return;
         var slides = track.children, total = slides.length, dotsBox = document.querySelector('.tst-dots');
-        var viewed = {}, auto = null, idx = 0;
+        var viewed = {}, auto = null, idx = 0, paused = false;
+        var pauseBtn = document.querySelector('.tst-pause');
         for (var i = 0; i < total; i++) {
             var d = document.createElement('button');
-            d.className = 'tst-dot'; d.setAttribute('role', 'tab');
-            d.setAttribute('aria-label', 'Review ' + (i + 1)); d.dataset.i = i;
+            d.className = 'tst-dot';
+            d.setAttribute('aria-label', 'Show review ' + (i + 1) + ' of ' + total);
+            d.dataset.i = i;
             dotsBox.appendChild(d);
         }
         function cur() {
-            var w = track.scrollWidth - track.clientWidth;
-            if (w <= 0) return 0;
-            var per = (total > 1) ? w / (total - 1) : 1;
-            return Math.round(track.scrollLeft / per);
+            var box = track.getBoundingClientRect(), mid = box.left + box.width / 2, best = 0, bd = 1e9;
+            for (var i = 0; i < total; i++) {
+                var r = slides[i].getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mid);
+                if (d < bd) { bd = d; best = i; }
+            }
+            return best;
         }
         function mark() {
             var i = cur();
             var dots = dotsBox.children;
-            for (var j = 0; j < dots.length; j++) dots[j].setAttribute('aria-selected', j === i ? 'true' : 'false');
+            for (var j = 0; j < dots.length; j++) {
+                if (j === i) dots[j].setAttribute('aria-current', 'true');
+                else dots[j].removeAttribute('aria-current');
+            }
             if (!viewed[i] && typeof gtag === 'function') {
                 viewed[i] = true;
                 gtag('event', 'testimonial_view', { office: slides[i].getAttribute('data-office') || '', position: (i + 1) + ' of ' + total, transport_type: 'beacon' });
@@ -879,14 +893,29 @@
         }
         function go(i) { slides[i].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' }); }
         function startAuto() {
+            if (paused) return;
             if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-            auto = setInterval(function () { idx = (cur() + 1) % total; go(idx); }, 6000);
+            if (!auto) auto = setInterval(function () { idx = (cur() + 1) % total; go(idx); }, 6000);
         }
         function stopAuto() { if (auto) { clearInterval(auto); auto = null; } }
         track.addEventListener('scroll', mark, { passive: true });
         dotsBox.addEventListener('click', function (e) { var t = e.target; if (t.dataset.i !== undefined) { stopAuto(); idx = +t.dataset.i; go(idx); } });
         document.querySelector('.tst-prev').addEventListener('click', function () { stopAuto(); idx = (cur() - 1 + total) % total; go(idx); });
         document.querySelector('.tst-next').addEventListener('click', function () { stopAuto(); idx = (cur() + 1) % total; go(idx); });
+        track.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                e.preventDefault(); stopAuto();
+                var step = slides[0].getBoundingClientRect().width + 18;
+                track.scrollBy({ left: e.key === 'ArrowRight' ? step : -step, behavior: 'smooth' });
+            }
+        });
+        pauseBtn.addEventListener('click', function () {
+            paused = !paused;
+            pauseBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+            pauseBtn.textContent = paused ? 'Play' : 'Pause';
+            pauseBtn.setAttribute('aria-label', paused ? 'Resume automatic review rotation' : 'Pause automatic review rotation');
+            if (paused) stopAuto(); else startAuto();
+        });
         var car = document.querySelector('.tst-carousel');
         car.addEventListener('mouseenter', stopAuto); car.addEventListener('focusin', stopAuto);
         car.addEventListener('mouseleave', startAuto); car.addEventListener('focusout', startAuto);
