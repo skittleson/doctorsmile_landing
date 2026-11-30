@@ -610,14 +610,16 @@
         .tst-prev { left: -12px; } .tst-next { right: -12px; }
         @media (max-width: 767px) { .tst-prev { left: 2px; } .tst-next { right: 2px; } }
         .tst-dots { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
-        .tst-dot { width: 10px; height: 10px; border-radius: 50%; border: none; background: #cfd8d6; cursor: pointer; padding: 0; }
-        .tst-dot[aria-selected="true"] { background: #1A7A6E; }
+        .tst-dot { width: 26px; height: 26px; border-radius: 50%; border: none; background: #cfd8d6; cursor: pointer; padding: 8px; background-clip: content-box; }
+        .tst-dot[aria-current="true"] { background: #1A7A6E; }
         .skip-link { position: absolute; left: -9999px; top: 0; z-index: 100; background: #1A7A6E; color: #fff; padding: 10px 18px; border-radius: 0 0 6px 0; text-decoration: none; font-size: 14px; }
         .skip-link:focus { left: 0; }
         a:focus-visible, button:focus-visible { outline: 3px solid #1A7A6E; outline-offset: 2px; }
         .tst-track:focus-visible { outline: 3px solid #1A7A6E; outline-offset: 2px; border-radius: 6px; }
         .tst-pause { position: absolute; top: -40px; right: 0; background: none; border: 1px solid #E8E0D7; border-radius: 6px; color: #1A7A6E; font-size: 12px; padding: 4px 10px; cursor: pointer; }
-    </style>
+        .site-foot { background: #1A7A6E; color: #FDF8F0; font-size: 13px; padding: 18px 0 74px; text-align: center; }
+    .site-foot a { color: #fff; text-decoration: underline; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#locations">Skip to office locations</a>
@@ -854,6 +856,11 @@
         </div>
     </section>
 </main>
+<footer class="site-foot">
+    <div class="container">
+        <p style="margin:0;">&copy; 2026 Dr. Smile Dental Group &middot; El Segundo &middot; Lomita &middot; San Pedro &middot; Torrance &middot; Corona Del Mar &middot; <a href="#locations" onclick="trackLocationClick('all','footer','#locations')">Find your office</a></p>
+    </div>
+</footer>
 <div class="sticky-call" role="navigation" aria-label="Call your nearest office">
     <a href="#locations" onclick="trackLocationClick('all','sticky_cta','#locations')">Find your office</a>
 </div>
