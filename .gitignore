@@ -9,6 +9,10 @@ Thumbs.db
 # Local test server
 http_server.pid
 
+# Hallmark scratch (screenshots, records)
+.hallmark/
+docs/.hallmark/
+
 # gstack / tooling
 .gstack/
 
