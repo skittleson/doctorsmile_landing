@@ -13,6 +13,13 @@
 Mon–Wed 8:00am–6:00pm, Thu 9:00am–6:00pm, Fri 8:30am–5:00pm, Sat/Sun closed.
 **Benefits:** Five offices · Most PPO insurance accepted · Español spoken · Same-week appointments.
 
+### Corona Del Mar (Newport), CA
+Cosmetic dentistry, veneers & All-on-Four implants
+2121 East Coast Hwy STE 140, Corona Del Mar, CA 92625
+- Call Now: [(949) 640-0222](tel:+1-949-640-0222)
+- Rating: 4.9 · 185 Google reviews
+- [More Info](https://doctorsmileonline.com/dentist-newport/)
+
 ### El Segundo, CA
 General & family dentistry, oral surgery
 11976 Aviation Blvd., El Segundo, CA 90304
@@ -25,7 +32,7 @@ Gum care, veneers & full-mouth restoration
 2104 Pacific Coast Hwy., Lomita, CA 90717
 - New Patients: [310-878-9532](tel:+1-310-878-9532)
 - Current Patients: [310-539-1111](tel:+1-310-539-1111)
-- Rating: 5.0 · 43 Doctor.com reviews
+- Rating: 4.9 · 245 Google reviews
 - [More Info](https://doctorsmileonline.com/dentist-lomita/)
 
 ### San Pedro, CA
@@ -33,6 +40,7 @@ Family care, implants & emergency dentistry
 1622 S Gaffey St, San Pedro, CA 90731
 - New Patients: [310-961-4222](tel:+1-310-961-4222)
 - Current Patients: [310-548-8128](tel:+1-310-548-8128)
+- Rating: 4.9 · 354 Google reviews
 - [More Info](https://doctorsmileonline.com/dentist-san-pedro/)
 
 ### Torrance, CA
@@ -40,13 +48,8 @@ Family dentistry, Invisalign & same-day care
 24667 Crenshaw Blvd. #D, Torrance, CA 90505
 - New Patients: [310-341-4783](tel:+1-310-341-4783)
 - Current Patients: [310-325-8555](tel:+1-310-325-8555)
+- Rating: 4.8 · 206 Google reviews
 - [More Info](https://doctorsmileonline.com/dentist-torrance/)
-
-### Corona Del Mar (Newport), CA
-Cosmetic dentistry, veneers & All-on-Four implants
-2121 East Coast Hwy STE 140, Corona Del Mar, CA 92625
-- Call Now: [(949) 640-0222](tel:+1-949-640-0222)
-- [More Info](https://doctorsmileonline.com/dentist-newport/)
 
 ## What Our Patients Say
 
