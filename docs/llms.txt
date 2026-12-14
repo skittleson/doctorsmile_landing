@@ -2,50 +2,43 @@
 
 > A Smile is Happiness You'll Find Right Under Your Nose
 
-Dr. Smile Dental Group (https://www.doctorsmile.com) is the official landing page
+Dr. Smile Dental Group (https://doctorsmile.com) is the official landing page
 for a family-owned, multi-specialty dental practice serving Southern California.
 This page is a chooser/landing hub that routes visitors to the two practice
 websites and lists the practice's office locations and phone numbers.
 
-## Key facts
+### Key facts
 
 - Brand: Dr. Smile Dental Group
 - Tagline: "A Smile is Happiness You'll Find Right Under Your Nose"
 - Practice type: Multi-specialty dentistry (oral surgery, dental implants,
   cosmetic dentistry, Invisalign/orthodontics, All-on-Four prosthetics)
+- Hours: Mon–Fri 8:00am–6:00pm, Sat/Sun by appointment — except Torrance:
+  Mon–Wed 8:00am–6:00pm, Thu 9:00am–6:00pm, Fri 8:30am–5:00pm, Sat/Sun closed.
 
 ## Guides
 
-- Dental Cost Guide (2026 South Bay prices): https://www.doctorsmile.com/cost/
-- Emergency Dentist Guide (what to do + who to call): https://www.doctorsmile.com/emergency/
-- Patient Review Analysis (262 Google reviews, by office): https://www.doctorsmile.com/reviews/
+- [Dental Cost Guide](https://doctorsmile.com/cost/): 2026 South Bay prices for implants, veneers, and routine care
+- [Emergency Dentist Guide](https://doctorsmile.com/emergency/): what to do and who to call for dental emergencies
+- [Patient Review Analysis](https://doctorsmile.com/reviews/): 262 Google reviews, broken down by office
 
 ## Practice websites
 
-- Hossein Javid, DDS: http://www.drsmiledental.com/
-- Mariam Nadi, DDS & Kayvon Javid, DDS: https://doctorsmileonline.com/
+- [Hossein Javid, DDS](http://www.drsmiledental.com/): full practice site
+- [Mariam Nadi, DDS & Kayvon Javid, DDS](https://doctorsmileonline.com/): full practice site
 
 ## Office locations & phones (Southern California)
 
-| City | Address | New Patients | Current Patients | Services | More Info |
-|---|---|---|---|---|---|
-| El Segundo, CA | 11976 Aviation Blvd., 90304 | 310-341-4788 | 310-643-6221 | General & family dentistry, oral surgery | https://toothopiadental.com/contact-us/ (Toothopia Dental — formerly Dr. Smile El Segundo, same ownership) |
-| Lomita, CA | 2104 Pacific Coast Hwy., 90717 | 310-878-9532 | 310-539-1111 | Gum care, veneers & full-mouth restoration | https://doctorsmileonline.com/dentist-lomita/ |
-| San Pedro, CA | 1622 S Gaffey St., 90731 | 310-961-4222 | 310-548-8128 | Family care, implants & emergency dentistry | https://doctorsmileonline.com/dentist-san-pedro/ |
-| Torrance, CA | 24667 Crenshaw Blvd. #D, 90505 | 310-341-4783 | 310-325-8555 | Family dentistry, Invisalign & same-day care | https://doctorsmileonline.com/dentist-torrance/ |
-| Corona Del Mar (Newport), CA | 2121 East Coast Hwy STE 140, 92625 | (949) 640-0222 | (949) 640-0222 | Cosmetic dentistry, veneers & All-on-Four implants | https://doctorsmileonline.com/dentist-newport/ |
+New and current patients are welcome at all five offices. To book, call your
+nearest office directly; Spanish-speaking patients are served at all locations.
 
-**Hours:** Mon–Fri 8:00am–6:00pm, Sat/Sun by appointment — except Torrance:
-Mon–Wed 8:00am–6:00pm, Thu 9:00am–6:00pm, Fri 8:30am–5:00pm, Sat/Sun closed.
+- [El Segundo, CA](https://toothopiadental.com/contact-us/): 11976 Aviation Blvd., 90304 — new 310-341-4788, current 310-643-6221 — general & family dentistry, oral surgery — Toothopia Dental (formerly Dr. Smile El Segundo, same ownership)
+- [Lomita, CA](https://doctorsmileonline.com/dentist-lomita/): 2104 Pacific Coast Hwy., 90717 — new 310-878-9532, current 310-539-1111 — gum care, veneers & full-mouth restoration
+- [San Pedro, CA](https://doctorsmileonline.com/dentist-san-pedro/): 1622 S Gaffey St., 90731 — new 310-961-4222, current 310-548-8128 — family care, implants & emergency dentistry
+- [Torrance, CA](https://doctorsmileonline.com/dentist-torrance/): 24667 Crenshaw Blvd. #D, 90505 — new 310-341-4783, current 310-325-8555 — family dentistry, Invisalign & same-day care
+- [Corona Del Mar (Newport), CA](https://doctorsmileonline.com/dentist-newport/): 2121 East Coast Hwy STE 140, 92625 — (949) 640-0222 — cosmetic dentistry, veneers & All-on-Four implants
 
-## Booking
-
-New and current patients are welcome at all five offices. To book an appointment,
-call your nearest office directly using the phone numbers in the table above.
-Spanish-speaking patients are served at all offices; call your local office to book
-or ask questions in Spanish.
-
-## Content
+## About this page
 
 The page contains: practice logo, tagline, two doctor/practice chooser panels,
 and an "Our Locations" section (5 office cards — each with a one-line service
@@ -54,7 +47,6 @@ blurb, address/directions link, phone number(s), shared hours, and a
 
 ## Related
 
-- [Hossein Javid, DDS — Full practice site](https://doctorsmileonline.com/)
-- [About / doctors](https://doctorsmileonline.com/about/)
-- [Services](https://doctorsmileonline.com/services/)
-- [Hossein Javid, DDS (drsmiledental.com)](http://www.drsmiledental.com/)
+- [About / doctors](https://doctorsmileonline.com/about/): doctors and practice background
+- [Services](https://doctorsmileonline.com/services/): full list of dental services
+- [Hossein Javid, DDS (drsmiledental.com)](http://www.drsmiledental.com/): external practice site
